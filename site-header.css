@@ -26,7 +26,7 @@
 /* 可修改｜頂部導覽列與按鈕的尺寸。 */
 .site-nav {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, var(--nav-button-width)));
+  grid-template-columns: repeat(6, minmax(0, var(--nav-button-width)));
   justify-content: center;
   grid-auto-rows: 1fr;
   gap: 0.375rem;
@@ -54,7 +54,7 @@
 .site-nav a[aria-current="page"] { background: #08645f; border-color: #08645f; color: #fff; }
 .site-nav a:focus-visible { outline: 2px solid #244f74; outline-offset: 3px; }
 
-@media (max-width: 46rem) {
+@media (max-width: 56rem) {
   .site-nav {
     grid-template-columns: repeat(3, minmax(0, var(--nav-button-width)));
   }

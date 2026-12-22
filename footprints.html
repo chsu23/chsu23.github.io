@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Footprints | Chang-Chieh Hsu (Jason)</title>
+  <meta name="description" content="Photos and moments from conferences, research events, and activities along Chang-Chieh Hsu's journey.">
+  <link rel="stylesheet" href="./site-header.css">
+  <style>
+    * { box-sizing: border-box; }
+
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      margin: 0;
+      background: #fff;
+      color: #1e2934;
+      font: 1.25rem/1.55 Calibri, Carlito, "Segoe UI", Arial, sans-serif;
+    }
+
+    h1, h2, p { margin: 0; }
+
+    main {
+      flex: 1;
+      width: min(100% - 3rem, 64rem);
+      margin: 0 auto;
+      padding: 1.5rem 0 2rem;
+    }
+
+    .gallery-intro { margin-bottom: 1.5rem; color: #52616f; }
+    .footprints-list { display: grid; gap: 2rem; }
+
+    .footprint-entry {
+      display: grid;
+      grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+      align-items: center;
+      gap: 1.75rem;
+      margin: 0;
+    }
+
+    .footprint-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    .footprint-entry h2 {
+      color: #159957;
+      font-size: 1.7rem;
+      line-height: 1.3;
+    }
+
+    .event-format { margin-top: 0.4rem; font-weight: 600; }
+    .event-date { margin-top: 0.8rem; color: #52616f; font-size: 1.125rem; }
+    .event-location { margin-top: 0.3rem; color: #52616f; font-size: 1.125rem; }
+
+    @media (max-width: 42rem) {
+      main { width: calc(100% - 2rem); }
+      .footprint-entry { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-banner">
+    <h1>Footprints</h1>
+  </header>
+  <nav class="site-nav" aria-label="Main navigation">
+    <a href="./index.html">Home</a>
+    <a href="./research-interests.html">Research</a>
+    <a href="./publications.html">Publications</a>
+    <a href="./footprints.html" aria-current="page">Footprints</a>
+    <a href="./research-tools.html">Research Tools</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+  <main>
+    <p class="gallery-intro">Conferences, events, and moments along the way.</p>
+    <div class="footprints-list">
+      <!-- Events are ordered newest first. Copy a figure to add an event, then update its photo, title, date, and location. -->
+      <figure class="footprint-entry">
+        <img class="footprint-photo"
+          src="./photos/CCIB-2026-Retreat-084.webp"
+          alt="Chang-Chieh Hsu presenting a three-minute flash talk at the 2026 CCIB Retreat at the Science History Institute in Philadelphia."
+          width="2048" height="1365" decoding="async">
+        <figcaption>
+          <h2>2026 CCIB Retreat</h2>
+          <p class="event-format">Three-Minute Flash Talk</p>
+          <p class="event-date"><time datetime="2026-12-14">December 14, 2026</time></p>
+          <p class="event-location">Science History Institute<br>Philadelphia, Pennsylvania</p>
+        </figcaption>
+      </figure>
+
+      <figure class="footprint-entry">
+        <img class="footprint-photo"
+          src="./photos/ub-university-wide-poster-2024.webp"
+          alt="Chang-Chieh Hsu at Alumni Arena for the University at Buffalo university-wide poster competition."
+          width="2048" height="1152" loading="lazy" decoding="async">
+        <figcaption>
+          <h2>University-Wide Poster Competition</h2>
+          <p class="event-format">Department-Nominated Participant</p>
+          <p class="event-date"><time datetime="2024-05-02">May 2, 2024</time></p>
+          <p class="event-location">Alumni Arena, University at Buffalo</p>
+        </figcaption>
+      </figure>
+
+      <figure class="footprint-entry">
+        <img class="footprint-photo"
+          src="./photos/ub-engineering-flash-talk-2024.webp"
+          alt="Chang-Chieh Hsu presenting at the University at Buffalo engineering three-minute flash talk competition."
+          width="2048" height="1365" loading="lazy" decoding="async">
+        <figcaption>
+          <h2>University at Buffalo Engineering Flash Talk Competition</h2>
+          <p class="event-format">Three-Minute Flash Talk</p>
+          <p class="event-date"><time datetime="2024-03-08">March 8, 2024</time></p>
+          <p class="event-location">University at Buffalo</p>
+        </figcaption>
+      </figure>
+
+      <figure class="footprint-entry">
+        <img class="footprint-photo"
+          src="./photos/ub-poster-competition-2023.jpeg"
+          alt="Chang-Chieh Hsu with his research poster at the University at Buffalo poster competition in Davis Hall."
+          width="2048" height="1536" loading="lazy" decoding="async">
+        <figcaption>
+          <h2>University at Buffalo Poster Competition</h2>
+          <p class="event-format">Poster Presentation</p>
+          <p class="event-date"><time datetime="2023-11-16">November 16, 2023</time></p>
+          <p class="event-location">Davis Hall, University at Buffalo</p>
+        </figcaption>
+      </figure>
+
+      <figure class="footprint-entry">
+        <img class="footprint-photo"
+          src="./photos/bmes-2023-seattle.webp"
+          alt="Chang-Chieh Hsu at the 2023 BMES Annual Meeting in Seattle."
+          width="2048" height="1152" loading="lazy" decoding="async">
+        <figcaption>
+          <h2>2023 BMES Annual Meeting</h2>
+          <p class="event-format">Poster Presentation</p>
+          <p class="event-date"><time datetime="2023-10-11">October 11, 2023</time></p>
+          <p class="event-location">Seattle Convention Center<br>Seattle, Washington</p>
+        </figcaption>
+      </figure>
+
+      <figure class="footprint-entry">
+        <img class="footprint-photo"
+          src="./photos/bmes-2021-orlando.webp"
+          alt="Chang-Chieh Hsu at the 2021 BMES Annual Meeting in Orlando."
+          width="2048" height="1536" loading="lazy" decoding="async">
+        <figcaption>
+          <h2>2021 BMES Annual Meeting</h2>
+          <p class="event-format">Poster Presentation</p>
+          <p class="event-date"><time datetime="2021-10-07">October 7, 2021</time></p>
+          <p class="event-location">Orlando World Center Marriott<br>Orlando, Florida</p>
+        </figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <p>&copy; 2026 Chang-Chieh Hsu (Jason). All rights reserved.</p>
+  </footer>
+</body>
+</html>
